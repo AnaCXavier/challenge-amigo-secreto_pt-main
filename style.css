@@ -1,0 +1,124 @@
+/* Resetando margens e preenchimento */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* Fundo escuro */
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container principal */
+.container {
+    background-color: rgba(30,30,30,0.7); /* Fundo semi-transparente */
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    width: 70%;
+    max-width: 650px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Imagem centralizada e destacada */
+.imagem-destaque {
+    width: 70%;
+    max-width: 400px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+/* Títulos */
+h1, h2 {
+    color: #e53935; /* vermelho */
+    margin-bottom: 10px;
+}
+
+/* Parágrafo */
+p {
+    color: #81c784; /* verde */
+    margin-bottom: 20px;
+}
+
+/* Campo de entrada */
+input[type="text"] {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Botões */
+button {
+    background-color: #e53935; /* vermelho */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #b71c1c; /* vermelho escuro */
+}
+
+button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+li {
+    background-color: #388e3c; /* verde */
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .imagem-destaque {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    input[type="text"], button {
+        width: 100%;
+    }
+}
+
+
+

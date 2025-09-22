@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Imagem centralizada -->
+      <img src="./imagens/imagem.jpg" alt="Imagem Destacada" class="imagem-destaque">
+
+
+        <h1>Jogo do Amigo Secreto</h1>
+        <p>Adicione amigos e sorteie quem vai tirar quem!</p>
+
+        <!-- Campo de entrada -->
+        <input type="text" id="amigo" placeholder="Digite o nome do amigo">
+
+        <!-- Botões -->
+        <div class="botoes">
+            <button onclick="adicionarAmigo()">Adicionar</button>
+            <button onclick="sortearAmigo()">Sortear</button>
+            <button id="reiniciar" onclick="reiniciarJogo()" disabled>Novo jogo</button>
+        </div>
+
+        <!-- Lista de amigos -->
+        <h2>Lista de Amigos</h2>
+        <ul id="listaAmigos"></ul>
+
+        <!-- Resultado -->
+        <h2>Resultado do Sorteio</h2>
+        <ul id="resultado"></ul>
+    </div>
+</body>
+</html>
+
+
+
+
