@@ -34,6 +34,15 @@ Um jogo web simples de **Amigo Secreto**, desenvolvido com **HTML, CSS e JavaScr
 ✔️ Textos e mensagens narrados em voz alta via **Web Speech API**.  
 
 ---
+💡 Aprendizado
+
+Fazer esse projeto do zero foi um verdadeiro desafio, principalmente porque eu não tinha nenhum conhecimento prévio em programação. Cada etapa — desde montar o layout até implementar a lógica do sorteio — exigiu pesquisa, prática e bastante persistência. 
+
+Foi uma verdedeira prova de fogo, já que estaav em jornada tripla, trabalhando, fazendo provas da faculdade e dedicando todo o tempo que tinha ao curso!
+
+Achei que não ia conseguir, mas apesar das dificuldades, dei meus primeiros passos no mundo do desenvolvimento. Esse projeto representa não apenas um exercício técnico, mas também a prova de que com esforço e dedicação é possível aprender algo totalmente novo. 🚀
+
+---
 
 Autora
 
